@@ -1,3 +1,3 @@
 # Advent of Code 2025
 
-Solutions to AOC 2025 using Python.
+Solutions to [Advent of Code 2025](https://adventofcode.com/2025) using Python.

@@ -50,6 +50,7 @@ def part2(data):
             idx += remainder_clicks
 
         if idx < 0:
+            # If we start loop at 0 and go into negative we should not increment counter again
             if prevIdx != 0:
                 zeroCount += 1
                 print("We go past 0 to L")
